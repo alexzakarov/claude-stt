@@ -1,0 +1,15 @@
+# STT Client Requirements
+# Audio capture and WebSocket communication
+
+# Audio processing
+sounddevice>=0.4.6
+numpy>=1.24.0
+scipy>=1.10.0
+
+# WebSocket client
+websockets>=12.0
+
+# Terminal automation
+pyautogui>=0.9.54
+keyboard>=0.13.5
+pyperclip>=1.8.2

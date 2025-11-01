@@ -1,0 +1,16 @@
+# STT Server Requirements
+# Whisper model inference and WebSocket server
+
+# Deep learning framework
+torch>=2.0.0
+transformers>=4.35.0
+
+# 8-bit quantization support (optional but recommended for VRAM efficiency)
+bitsandbytes>=0.41.0
+accelerate>=0.24.0
+
+# Audio processing
+numpy>=1.24.0
+
+# WebSocket server
+websockets>=12.0

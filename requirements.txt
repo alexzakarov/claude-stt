@@ -1,0 +1,11 @@
+torch>=2.0.0
+transformers>=4.36.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+pyaudio>=0.2.13
+sounddevice>=0.4.6
+numpy>=1.24.0
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+keyboard>=0.13.5
+scipy>=1.10.0
